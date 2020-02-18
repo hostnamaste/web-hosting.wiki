@@ -4,7 +4,7 @@ If you are looking to upgrade a dedicated server, remember that not all dedicate
  
 In this technology-driven era, there is one name that comes up among the list of the powerful Windows servers, that’s none other than Linux servers. This name has successfully managed to establish its image in the realm of server domain with its exceptionally outstanding performance. For those who don't know, Linux has been playing a key role in many ecommerce projects for years, ensuring they run efficiently and smoothly. 
 
-Because it’s not a cakewalk to analyse key business features individually, one must look for a service provider which essentially operates with the best technology. In a nutshell, you must have a clear insight about how your actual business functions in the ‘real’ world, otherwise you'll end up choosing a **[cheap Linux hosting](https://www.hostnamaste.com/)**. 
+Because it’s not a cakewalk to analyse key business features individually, one must look for a service provider which essentially operates with the best technology. In a nutshell, you must have a clear insight about how your actual business functions in the ‘real’ world, otherwise you'll end up choosing a **[cheap Linux hosting](https://www.hostnamaste.com/linux-plesk-shared-hosting.php)**. 
 
 **What do you mean by Dedicated Server?**
 
