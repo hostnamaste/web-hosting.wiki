@@ -16,7 +16,7 @@ KVM, short for Kernel-based Virtual Machine, is a virtualization technology that
 
 **4. Root Access:** You have full root access to your virtual server, giving you complete control over the server environment. This is especially beneficial for developers and businesses with specific software and security requirements.
 
-5.	Enhanced Security: Isolation between VPS instances and robust virtualization technology provides a high level of security. Your data and applications are less vulnerable to security threats.
+**5. Enhanced Security:** Isolation between VPS instances and robust virtualization technology provides a high level of security. Your data and applications are less vulnerable to security threats.
 
 **6. Dedicated IP:** KVM VPS hosting comes with a dedicated IP address, which can improve your website's SEO and enable SSL certificate installation for secure data transfer.
 
